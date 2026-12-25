@@ -3,7 +3,7 @@ import os
 
 app = Flask(__name__)
 
-DETECTOR_URL = "https://amritrajbhagat31-plant-disease-detector.hf.space"
+DETECTOR_URL = "https://amritrajbhagat31-plant-disease-detector.static.hf.space/index.html"
 
 PAGE = r'''<!doctype html>
 <html lang="en">
@@ -26,7 +26,7 @@ main{max-width:1100px;margin:auto;padding:46px 22px 70px}.hero{display:grid;grid
 <main>
 <section class="hero"><div><div class="eyebrow">Smarter plant care starts here</div><h1>Give your plants<br>the care they deserve.</h1><p>Upload a clear photo of a single plant leaf to explore an AI-generated prediction of its possible condition, then learn simple ways to care for your plant.</p><a class="btn" href="#detector">Try leaf detection ↓</a></div><div class="hero-art" aria-label="Plant illustration">🪴</div></section>
 <section id="detector" class="panel"><h2 class="section-title">AI Leaf Health Detector</h2><p class="sub">Upload one leaf photo in the detector below. For best results, use a clear, well-lit photo with one leaf visible.</p>
-<iframe class="detector" src="https://amritrajbhagat31-plant-disease-detector.hf.space" title="Plant disease image classifier" loading="lazy" allow="camera; clipboard-read; clipboard-write"></iframe>
+<iframe class="detector" src="https://amritrajbhagat31-plant-disease-detector.static.hf.space/index.html" title="Plant disease image classifier" loading="lazy" allow="camera; clipboard-read; clipboard-write"></iframe>
 <p><a class="open-link" href="https://huggingface.co/spaces/amritrajbhagat31/plant-disease-detector" target="_blank" rel="noopener">If the detector does not load, open it in a new tab ↗</a></p>
 <div class="notice"><b>Important:</b> This is an educational AI demonstration. Predictions can be wrong, especially for photos taken outdoors or plants outside the model's training categories. Do not use the result alone to decide how to treat a plant.</div></section>
 <section style="margin-top:38px"><h2 class="section-title">Plants covered by the project</h2><p class="sub">The model's training categories include these eight plants.</p><div class="plants">
